@@ -1,385 +1,138 @@
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nova Architects — Arxitektura va zamonaviy shaharsozlik byurosi</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230f172a'><path d='M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm6 12H6v-1c0-2 4-3.1 6-3.1s6 1.1 6 3.1v1z'/></svg>">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tarh arxitektura byurosi (Toxa) — Uy, ofis va jamoat binolari loyihalari</title>
+<meta name="description" content="Loyihani chizishdan oldin yer uchastkasiga borib, quyosh va shamol yoʻnalishini, qoʻshni binolarni oʻrganamiz. Keyin eskiz, 3D model va qurilish uchun toʻliq chizmalar.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<style>:root{--main:#374151;--dark:#0d1117;--accent:#b45309;--soft:#f3f4f6;--font:'Inter'}</style>
 </head>
 <body>
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mark"><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i></span><span>Tarh arxitektura byurosi <small>(Toxa)</small></span></a>
+    <nav class="nav" id="nav" aria-label="Asosiy menyu">
+      <a href="#xizmatlar">Xizmatlar</a><a href="#biz-haqimizda">Biz haqimizda</a><a href="#tartib">Qanday ishlaymiz</a><a href="#savollar">Savollar</a><a href="#aloqa">Aloqa</a>
+    </nav>
+    <a class="btn small" href="#aloqa">Soʻrov yuborish</a>
+    <button class="burger" id="burger" type="button" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="nav"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+  </div>
+</header>
 
-  <!-- HEADER -->
-  <header class="header">
-    <div class="container nav-container">
-      <a href="#hero" class="logo">
-        <span class="logo-mark">▲</span>
-        <span class="logo-name">NOVA <span>ARCHITECTS</span></span>
-      </a>
-
-      <input type="checkbox" id="menu-toggle" class="menu-toggle">
-      <label for="menu-toggle" class="burger-btn" aria-label="Menyuni ochish">
-        <span></span>
-        <span></span>
-        <span></span>
-      </label>
-
-      <nav class="nav-menu">
-        <a href="#byuro" class="nav-link">Byuro haqida</a>
-        <a href="#xizmatlar" class="nav-link">Xizmatlar</a>
-        <a href="#loyihalar" class="nav-link">Loyihalar</a>
-        <a href="#falsafa" class="nav-link">Falsafa</a>
-        <a href="#fikrlar" class="nav-link">Fikrlar</a>
-        <a href="#aloqa" class="btn btn-dark nav-btn">Loyihani muhokama qilish</a>
-      </nav>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="tag">Uy, ofis va jamoat binolari loyihalari</p>
+      <h1>Bino joyiga, quyoshga va odamlarga mos boʻlsin</h1>
+      <p class="lead">Loyihani chizishdan oldin yer uchastkasiga borib, quyosh va shamol yoʻnalishini, qoʻshni binolarni oʻrganamiz. Keyin eskiz, 3D model va qurilish uchun toʻliq chizmalar.</p>
+      <div class="actions"><a class="btn" href="#aloqa">Soʻrov yuborish</a><a class="btn ghost" href="#xizmatlar">Narxlarni koʻrish</a></div>
+      <ul class="facts"><li><i class="fa-solid fa-clock" aria-hidden="true"></i>2012-yildan beri</li><li><i class="fa-solid fa-location-dot" aria-hidden="true"></i>90 dan ortiq loyiha</li><li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Mualliflik nazorati</li></ul>
     </div>
-  </header>
+    <figure class="hero-photo"><img src="img/c02.jpg" alt="Tarh arxitektura byurosi" width="960" height="640"></figure>
+  </div>
+</section>
 
-  <!-- HERO -->
-  <section class="hero" id="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <div class="arch-badge"><i class="fa-solid fa-landmark" aria-hidden="true"></i> Zamonaviy shaharsozlik va estetika</div>
-        <h1 class="hero-title">Shahar qiyofasini oʻzgartiruvchi vaqtga boʻysunmas arxitektura</h1>
-        <p class="hero-desc">
-          Nova Architects — jamoat binolari, biznes markazlari, turar-joy majmualari va eksklyuziv xususiy qarorgohlar uchun konseptual arxitektura loyihalarini yaratuvchi xalqaro darajadagi byuro.
-        </p>
-        <div class="hero-actions">
-          <a href="#loyihalar" class="btn btn-dark btn-lg">Tanlangan loyihalar</a>
-          <a href="#aloqa" class="btn btn-outline-dark btn-lg">Uchrashuv belgilash</a>
-        </div>
-        <div class="hero-metrics">
-          <div class="metric-item">
-            <span class="m-num">120 000+</span>
-            <span class="m-txt">kv.m loyihalangan maydon</span>
-          </div>
-          <div class="metric-item">
-            <span class="m-num">12 yil</span>
-            <span class="m-txt">Mualliflik amaliyoti</span>
-          </div>
-          <div class="metric-item">
-            <span class="m-num">100%</span>
-            <span class="m-txt">BIM loyihalash texnologiyasi</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-visual">
-        <div class="arch-showcase">
-          <div class="as-tag">Konseptual loyiha</div>
-          <div class="arch-svg">
-            <svg viewBox="0 0 160 120" width="130" height="96" fill="none">
-              <!-- Geometric Architecture Blueprint -->
-              <polygon points="80,15 140,50 140,105 80,105" fill="#1e293b"/>
-              <polygon points="80,15 20,50 20,105 80,105" fill="#334155"/>
-              <line x1="80" y1="15" x2="80" y2="105" stroke="#94a3b8" stroke-width="1.5"/>
-              <line x1="20" y1="50" x2="80" y2="65" stroke="#94a3b8" stroke-width="1.5"/>
-              <line x1="140" y1="50" x2="80" y2="65" stroke="#94a3b8" stroke-width="1.5"/>
-              <line x1="20" y1="75" x2="80" y2="90" stroke="#94a3b8" stroke-width="1.5"/>
-              <line x1="140" y1="75" x2="80" y2="90" stroke="#94a3b8" stroke-width="1.5"/>
-            </svg>
-          </div>
-          <div class="as-info">
-            <span class="as-cat">Jamoat binosi</span>
-            <h3>"Nova Tower" Biznes Markazi</h3>
-            <p>18 qavatli energiya tejamkor ofis minorasi va panoramik atrium.</p>
-            <div class="as-footer">
-              <span class="as-badge">Toshkent Siti</span>
-              <a href="#aloqa" class="as-link">Batafsil →</a>
-            </div>
-          </div>
-        </div>
-      </div>
+<section class="sec" id="xizmatlar">
+  <div class="wrap">
+    <div class="head"><h2>Xizmatlar va narxlar</h2><p>Narxlar 2026-yil uchun. Aniq summa buyurtma paytida kelishiladi.</p></div>
+    <div class="tabs" role="tablist"><button type="button" role="tab" data-g="" aria-selected="true">Hammasi</button><button type="button" role="tab" data-g="Loyihalash" aria-selected="false">Loyihalash</button><button type="button" role="tab" data-g="Interyer" aria-selected="false">Interyer</button><button type="button" role="tab" data-g="Nazorat" aria-selected="false">Nazorat</button></div>
+    <div class="items" id="items">
+      <article class="item" data-g="Loyihalash">
+        <div><h3>Xususiy uy loyihasi</h3><p>Eskiz, 3D model, arxitektura va konstruktiv qism</p></div>
+        <div class="price"><b>120 000 soʻm</b><span>/ m²</span><button type="button" class="pick" data-id="x0">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Loyihalash">
+        <div><h3>Ofis yoki doʻkon binosi</h3><p>Ekspertizadan oʻtkazish bilan</p></div>
+        <div class="price"><b>150 000 soʻm</b><span>/ m²</span><button type="button" class="pick" data-id="x1">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Loyihalash">
+        <div><h3>Eskiz loyiha</h3><p>Rejalar va tashqi koʻrinish, 2 variant</p></div>
+        <div class="price"><b>40 000 soʻm</b><span>/ m²</span><button type="button" class="pick" data-id="x2">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Interyer">
+        <div><h3>Interyer dizayni</h3><p>Rejalashtirish, materiallar, 3D</p></div>
+        <div class="price"><b>90 000 soʻm</b><span>/ m²</span><button type="button" class="pick" data-id="x3">Tanlash</button></div>
+      </article>
+      <article class="item" data-g="Nazorat">
+        <div><h3>Mualliflik nazorati</h3><p>Oyiga 4 tashrif, qurilishchilar bilan ishlash</p></div>
+        <div class="price"><b>3 000 000 soʻm</b><span>/ oy</span><button type="button" class="pick" data-id="x4">Tanlash</button></div>
+      </article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- BYURO HAQIDA -->
-  <section class="section bg-light" id="byuro">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Byuro haqida</span>
-        <h2 class="section-title">Shakl, funksiya va atrof-muhit uygʻunligi</h2>
-        <p class="section-desc">Biz har bir bino inson ruhiyatiga ijobiy taʼsir koʻrsatishi va tabiat bilan hamohang boʻlishi kerak deb hisoblaymiz.</p>
-      </div>
-
-      <div class="values-grid">
-        <div class="val-card">
-          <div class="vc-icon"><i class="fa-solid fa-landmark" aria-hidden="true"></i></div>
-          <h3>Konseptual chuqurlik</h3>
-          <p>Har bir loyiha shunchaki bino emas, oʻziga xos meʼmoriy falsafa va tarixiy muhitga hurmat bilan yaratiladi.</p>
-        </div>
-        <div class="val-card">
-          <div class="vc-icon"><i class="fa-solid fa-laptop" aria-hidden="true"></i></div>
-          <h3>Toʻliq BIM loyihalash</h3>
-          <p>Revit va zamonaviy axborot modellashtirish orqali qurilishdagi xatoliklar va toʻqnashuvlar 100% oldindan bartaraf etiladi.</p>
-        </div>
-        <div class="val-card">
-          <div class="vc-icon"><i class="fa-solid fa-leaf" aria-hidden="true"></i></div>
-          <h3>Yashil standartlar</h3>
-          <p>Quyosh nuri, tabiiy ventilyatsiya va yomgʻir suvlaridan foydalanish kabi barqaror eko-yechimlar integratsiyasi.</p>
-        </div>
-      </div>
+<section class="sec soft" id="biz-haqimizda">
+  <div class="wrap about">
+    <figure><img src="img/c10.jpg" alt="Tarh arxitektura byurosi" loading="lazy" width="960" height="640"></figure>
+    <div>
+      <h2>Chiroyli boʻlishi yetmaydi — ishlashi kerak</h2>
+      <p>Byuroda yetti nafar arxitektor va ikki nafar konstruktor ishlaydi. Har bir loyihada issiqlik, quyosh va tejamkorlikni hisoblaymiz: yozda salqin, qishda iliq turadigan uy kam elektr yeydi. Qurilish boshlangach, chizmalar qanday bajarilayotganini oʻzimiz kuzatamiz.</p>
+      <ul class="ticks"><li><i class="fa-solid fa-check" aria-hidden="true"></i>Uchastkaga bepul chiqish</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Smeta bilan birga loyiha</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Ekspertiza va ruxsatnomalarda yordam</li></ul>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- XIZMATLAR -->
-  <section class="section" id="xizmatlar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Xizmatlarimiz</span>
-        <h2 class="section-title">Kompleks meʼmoriy loyihalash bosqichlari</h2>
-        <p class="section-desc">Gʻoya va eskizdan boshlab to toʻliq foydalanishga topshirilguncha.</p>
-      </div>
+<section class="sec" id="tartib">
+  <div class="wrap">
+    <div class="head"><h2>Qanday ishlaymiz</h2></div>
+    <ol class="steps"><li><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i><h3>Tanishuv</h3><p>Vazifa va uchastka</p></li><li><i class="fa-solid fa-comments" aria-hidden="true"></i><h3>Eskiz</h3><p>2 ta variant</p></li><li><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i><h3>Ishchi loyiha</h3><p>Toʻliq chizmalar</p></li><li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><h3>Nazorat</h3><p>Qurilish davomida</p></li></ol>
+  </div>
+</section>
 
-      <div class="services-grid">
-        <div class="serv-box">
-          <div class="sb-num">01</div>
-          <h3>Bosh reja va shaharsozlik</h3>
-          <p>Katta hududlar, kvartallar va turar-joy majmualarining funksional bosh rejasini (Master Plan) ishlab chiqish.</p>
-        </div>
+<section class="sec soft" id="savollar">
+  <div class="wrap narrow">
+    <div class="head"><h2>Koʻp beriladigan savollar</h2></div>
+    <details open><summary>Loyiha qancha vaqt oladi?</summary><p>Xususiy uy uchun 6–10 hafta, jamoat binosi uchun 3–5 oy.</p></details>
+    <details><summary>Tayyor loyihalar sotasizlarmi?</summary><p>Yoʻq, har bir loyiha uchastka va oilaga moslab chiziladi.</p></details>
+    <details><summary>Qurilish ishlarini ham qilasizlarmi?</summary><p>Oʻzimiz qurmaymiz, lekin ishonchli pudratchilarni tavsiya qilamiz va nazorat qilamiz.</p></details>
+  </div>
+</section>
 
-        <div class="serv-box">
-          <div class="sb-num">02</div>
-          <h3>Bino arxitekturasi</h3>
-          <p>Jamoat, savdo, sanoat va turar-joy binolarining konstruktiv, meʼmoriy va muhandislik ishchi loyihalari.</p>
-        </div>
-
-        <div class="serv-box">
-          <div class="sb-num">03</div>
-          <h3>Jamoat va xususiy interyerlar</h3>
-          <p>Ofislar, mehmonxonalar, restoranlar va premium villalar uchun eksklyuziv interyer arxitekturasi.</p>
-        </div>
-
-        <div class="serv-box">
-          <div class="sb-num">04</div>
-          <h3>Mualliflik nazorati</h3>
-          <p>Qurilish maydonida har bir detal loyihaga qatʼiy muvofiq bajarilishini doimiy nazorat qilish.</p>
-        </div>
-      </div>
+<section class="sec dark" id="aloqa">
+  <div class="wrap contact">
+    <div>
+      <h2>Loyiha boʻyicha uchrashuv</h2>
+      <p>Formani toʻldiring, ish vaqtida 15 daqiqa ichida qoʻngʻiroq qilamiz.</p>
+      <ul class="info">
+        <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+998712567033">+998 71 256 70 33</a></li>
+        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Toshkent, Mirzo Ulugʻbek tumani, Mavlono Riyoziy koʻchasi, 21-uy<small>Moʻljal: «Hamid Olimjon» metrosi</small></span></li>
+        <li><i class="fa-solid fa-clock" aria-hidden="true"></i>Dush – Juma 9:00 – 18:00</li>
+        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i>tarh@arxitektura-namuna.uz</li>
+        <li><i class="fa-brands fa-telegram" aria-hidden="true"></i>Telegram: @tarh_arxitektura</li>
+      </ul>
     </div>
-  </section>
+    <form class="form" id="form" novalidate>
+      <label>Ismingiz<input id="f-name" name="name" autocomplete="name" placeholder="Masalan: Dilnoza" required></label>
+      <label>Telefon raqamingiz<input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998 90 123 45 67" required></label>
+      <label>Xizmat<select id="f-item" name="item"><option value="x0">Xususiy uy loyihasi — 120 000 soʻm</option><option value="x1">Ofis yoki doʻkon binosi — 150 000 soʻm</option><option value="x2">Eskiz loyiha — 40 000 soʻm</option><option value="x3">Interyer dizayni — 90 000 soʻm</option><option value="x4">Mualliflik nazorati — 3 000 000 soʻm</option></select></label>
+      <div class="row2">
+        <label>Maydon (m²)<input id="f-extra" name="extra" type="number" min="1" value="200"></label>
 
-  <!-- TANLANGAN LOYIHALAR -->
-  <section class="section bg-light" id="loyihalar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Portfolio</span>
-        <h2 class="section-title">Tanlangan arxitektura loyihalari</h2>
-        <p class="section-desc">Poytaxt va viloyatlarda amalga oshirilgan yirik obʼyektlar.</p>
       </div>
+      <label>Izoh<textarea id="f-note" name="note" rows="3" placeholder="Qoʻshimcha istaklaringiz"></textarea></label>
+      <p class="sum" id="sum" aria-live="polite"></p>
+      <button class="btn wide" type="submit">Soʻrov yuborish</button>
+      <p class="msg" id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
 
-      <div class="projects-grid">
-        <!-- Project 1 -->
-        <div class="proj-card">
-          <div class="pj-visual pv-slate">
-            <span class="pj-icon"><i class="fa-solid fa-building" aria-hidden="true"></i></span>
-          </div>
-          <div class="pj-info">
-            <span class="pj-tag">Tijorat binosi</span>
-            <h3>"Silk Road" Savdo va Madaniyat Markazi</h3>
-            <p>Samarqand shahrida anʼanaviy naqshlar va zamonaviy oyna fasad uygʻunligi (24 000 kv.m).</p>
-          </div>
-        </div>
-
-        <!-- Project 2 -->
-        <div class="proj-card">
-          <div class="pj-visual pv-zinc">
-            <span class="pj-icon"><i class="fa-solid fa-leaf" aria-hidden="true"></i></span>
-          </div>
-          <div class="pj-info">
-            <span class="pj-tag">Eko-qurilish</span>
-            <h3>"Oasis Living" Kvartali</h3>
-            <p>Toshkent viloyatida past qavatli, shaxsiy bogʻlarga ega ekologik turar-joy zonasi (12 gektar).</p>
-          </div>
-        </div>
-
-        <!-- Project 3 -->
-        <div class="proj-card">
-          <div class="pj-visual pv-dark">
-            <span class="pj-icon"><i class="fa-solid fa-house-chimney" aria-hidden="true"></i></span>
-          </div>
-          <div class="pj-info">
-            <span class="pj-tag">Xususiy qarorgoh</span>
-            <h3>"Villa Minimal" Rezidensiyasi</h3>
-            <p>Boʻstonliq tog‘ yonbagʻridagi beton, shisha va tabiiy toshdan barpo etilgan villa (850 kv.m).</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FALSAFA -->
-  <section class="section" id="falsafa">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Qadriyatlar</span>
-        <h2 class="section-title">Bizning meʼmoriy tamoyillarimiz</h2>
-        <p class="section-desc">Har bir chizilgan chiziq ortida aniq mantiq va insoniy ehtiyoj yotadi.</p>
-      </div>
-
-      <div class="principles-grid">
-        <div class="pr-item">
-          <div class="pr-icon"><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i></div>
-          <h3>Mutanosiblik va proporsiya</h3>
-          <p>Klassik geometriya qonunlari va zamonaviy parametrik shakllarning uygʻun proporsiyasi.</p>
-        </div>
-        <div class="pr-item">
-          <div class="pr-icon"><i class="fa-solid fa-sun" aria-hidden="true"></i></div>
-          <h3>Tabiiy yorugʻlik kuchi</h3>
-          <p>Binolarni shunday joylashtiramizki, kun davomida tabiiy quyosh nuri maksimal darajada kirib turadi.</p>
-        </div>
-        <div class="pr-item">
-          <div class="pr-icon"><i class="fa-solid fa-cubes-stacked" aria-hidden="true"></i></div>
-          <h3>Haqiqiy materiallar</h3>
-          <p>Beton, yogʻoch, metall va tosh — sunʼiy taqlidlarsiz, oʻzining tabiiy jozibasi bilan koʻrinadi.</p>
-        </div>
-        <div class="pr-item">
-          <div class="pr-icon"><i class="fa-solid fa-earth-asia" aria-hidden="true"></i></div>
-          <h3>Shahar muhitiga hurmat</h3>
-          <p>Bino atrofidagi landshaft va qoʻshni imoratlarga xalaqit bermasdan, shaharga yangi nafas olib kiradi.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FIKRLAR -->
-  <section class="section bg-light" id="fikrlar">
-    <div class="container">
-      <div class="section-header">
-        <span class="sub-title">Hamkorlar</span>
-        <h2 class="section-title">Developerlar va buyurtmachilar fikri</h2>
-        <p class="section-desc">Yirik loyihalarni birgalikda muvaffaqiyatli amalga oshirgan doʻstlarimiz.</p>
-      </div>
-
-      <div class="reviews-grid">
-        <div class="rev-card">
-          <div class="stars">★★★★★</div>
-          <p class="rev-text">"Nova Architects jamoasi bilan 50 000 kv.mlik turar-joy majmuasini loyihalashtirdik. BIM modellashtirish tufayli qurilishda birorta ham toʻqnashuv boʻlmadi, vaqt va mablagʻni jiddiy tejadik."</p>
-          <div class="rev-author">
-            <strong>Oybek Mamatqulov</strong>
-            <span>"Capital Build" bosh muhandisi</span>
-          </div>
-        </div>
-
-        <div class="rev-card">
-          <div class="stars">★★★★★</div>
-          <p class="rev-text">"Biznes markazimiz arxitekturasi shahar boʻylab mashhur boʻlib ketdi. Xonalar qulayligi, atriumdagi tabiiy yorugʻlik va fasad yechimlari juda yuqori darajada."</p>
-          <div class="rev-author">
-            <strong>Nargiza Tojiyeva</strong>
-            <span>"Nova Plaza" boshqaruvchi direktori</span>
-          </div>
-        </div>
-
-        <div class="rev-card">
-          <div class="stars">★★★★★</div>
-          <p class="rev-text">"Togʻdagi shaxsiy villamiz loyihasini aynan shu byuroga topshirgan edik. Relyefning qiyinligiga qaramay, tabiat bilan aql bovar qilmas uygʻunlik yaratishdi."</p>
-          <div class="rev-author">
-            <strong>Farrux Zohidov</strong>
-            <span>Tadbirkor, Toshkent</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ALOQA / FORMA -->
-  <section class="section" id="aloqa">
-    <div class="container">
-      <div class="contact-box">
-        <div class="cb-info">
-          <span class="sub-title text-gold">Hamkorlik</span>
-          <h2 class="cb-title">Yangi arxitektura loyihasini boshlaymiz</h2>
-          <p class="cb-desc">
-            Obʼyekt turi, joylashuvi va maydonini koʻrsatib soʻrov qoldiring. Yetakchi arxitektorimiz siz bilan bogʻlanib, dastlabki konsultatsiya vaqtini belgilaydi.
-          </p>
-          <div class="cb-contacts">
-            <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Toshkent sh., Mirobod tumani, Taras Shevchenko koʻchasi, 21-uy</p>
-            <p><i class="fa-solid fa-phone" aria-hidden="true"></i> +998 71 200 80 90</p>
-            <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> studio@novaarchitects-namuna.uz</p>
-          </div>
-        </div>
-
-        <div class="cb-form-container">
-          <form class="contact-form" action="#aloqa" method="get">
-            <div class="form-group">
-              <label for="na-name">Ism va familiyangiz</label>
-              <input type="text" id="na-name" placeholder="Masalan: Sardor Komilov" required>
-            </div>
-            <div class="form-group">
-              <label for="na-phone">Telefon raqamingiz</label>
-              <input type="tel" id="na-phone" placeholder="+998 90 123 45 67" required>
-            </div>
-            <div class="form-group">
-              <label for="na-type">Loyiha yoʻnalishi</label>
-              <select id="na-type">
-                <option value="public">Jamoat yoki biznes markazi</option>
-                <option value="residential">Turar-joy majmuasi</option>
-                <option value="villa">Xususiy rezidensiya / Villa</option>
-                <option value="interior">Tijorat interyeri</option>
-                <option value="masterplan">Shaharsozlik bosh rejasi</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="na-sq">Taxminiy maydon (kv.m)</label>
-              <input type="text" id="na-sq" placeholder="Masalan: 1 500 kv.m">
-            </div>
-            <button type="submit" class="btn btn-dark btn-block btn-lg">Uchrashuv soʻrovini yuborish</button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <div class="logo">
-            <span class="logo-mark">▲</span>
-            <span class="logo-name text-white">NOVA <span>ARCHITECTS</span></span>
-          </div>
-          <p class="brand-text">
-            Oʻzbekiston va Markaziy Osiyo boʻylab zamonaviy arxitektura, shaharsozlik va interyer byurosi.
-          </p>
-        </div>
-
-        <div class="footer-col">
-          <h4>Amaliyot</h4>
-          <ul>
-            <li><a href="#xizmatlar">Bosh rejalashtirish</a></li>
-            <li><a href="#xizmatlar">Bino arxitekturasi</a></li>
-            <li><a href="#xizmatlar">Interyer dizayn</a></li>
-            <li><a href="#xizmatlar">Mualliflik nazorati</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Kompaniya</h4>
-          <ul>
-            <li><a href="#byuro">Byuro haqida</a></li>
-            <li><a href="#loyihalar">Loyihalarimiz</a></li>
-            <li><a href="#falsafa">Meʼmoriy falsafa</a></li>
-            <li><a href="#fikrlar">Mijozlar fikri</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Manzil</h4>
-          <p>Toshkent sh., T. Shevchenko koʻchasi, 21-uy</p>
-          <p>+998 71 200 80 90</p>
-          <p>Du — Ju: 09:30 — 18:30</p>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p>&copy; 2026 Nova Architects Byurosi. Barcha huquqlar himoyalangan.</p>
-        <p class="demo-notice">Bu namunaviy dizayn</p>
-      </div>
-    </div>
-  </footer>
-
+<footer class="foot">
+  <div class="wrap fgrid">
+    <div><a class="logo" href="#top"><span class="mark"><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i></span><span>Tarh arxitektura byurosi <small>(Toxa)</small></span></a><p>Uy, ofis va jamoat binolari loyihalari.</p></div>
+    <div><h3>Boʻlimlar</h3><a href="#xizmatlar">Xizmatlar</a><a href="#biz-haqimizda">Biz haqimizda</a><a href="#savollar">Savollar</a><a href="#aloqa">Aloqa</a></div>
+    <div><h3>Aloqa</h3><span>+998 71 256 70 33</span><span>Dush – Juma 9:00 – 18:00</span></div>
+  </div>
+  <div class="wrap fine">
+    <p>UI namunasi: kompaniya, manzil, telefon va narxlar namuna uchun yozilgan.</p>
+    <p>Suratlar: <a href="https://commons.wikimedia.org/wiki/File:Budapest_scale_model_01.jpg">Lessormore</a>, CC BY 4.0; <a href="https://commons.wikimedia.org/wiki/File:Architect's_drawing_of_University_of_Texas_at_Arlington's_Fine_Arts_building%2C_North_Elevation_(10015327).jpg">University of Texas at Arlington News Service Photograph Col</a>, CC BY 4.0 — Wikimedia Commons.</p>
+  </div>
+</footer>
+<script>window.ITEMS=[{"id":"x0","name":"Xususiy uy loyihasi","price":120000},{"id":"x1","name":"Ofis yoki doʻkon binosi","price":150000},{"id":"x2","name":"Eskiz loyiha","price":40000},{"id":"x3","name":"Interyer dizayni","price":90000},{"id":"x4","name":"Mualliflik nazorati","price":3000000}];</script>
+<script src="app.js"></script>
 </body>
 </html>
-

@@ -1,7 +1,12 @@
-# Nova Architects — Arxitektura va zamonaviy shaharsozlik byurosi
+# Tarh arxitektura byurosi (Toxa)
 
-Statik sayt (HTML, CSS, JavaScript). UI namunasi: kompaniya, manzil, narx va sharhlar namuna uchun yozilgan.
+Uy, ofis va jamoat binolari loyihalari. Statik sayt: HTML, CSS va JavaScript.
+
+- Xizmatlar va narxlar, guruhlar boʻyicha saralash
+- Tanlangan xizmat formaga tushadi, taxminiy summa hisoblanadi
+- Telefon raqami +998 formatida tekshiriladi
+- Telefon va kompyuter uchun moslashgan
 
 Jonli sayt: https://toxa-novaarchitects.vercel.app
 
-Lokal ochish: `index.html` faylini brauzerda oching.
+UI namunasi: kompaniya, manzil va narxlar namuna uchun yozilgan. Suratlar Wikimedia Commonsʼdan, mualliflari sayt pastida koʻrsatilgan.
